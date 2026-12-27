@@ -13,6 +13,8 @@ SLOT="0"
 KEYWORDS="*"
 IUSE="efi ipv6 iso lkrn +qemu undi usb vmware"
 
+PATCHES=( "${FILESDIR}/ipxe-1.21.1-gcc16-c23.patch" )
+
 DEPEND="
 	app-arch/xz-utils
 	dev-lang/perl
